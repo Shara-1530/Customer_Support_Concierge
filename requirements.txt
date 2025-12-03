@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+aiofiles
+jinja2
+python-multipart
+httpx
+pydantic
+python-dotenv
